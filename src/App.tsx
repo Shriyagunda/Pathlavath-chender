@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import {
   ArrowDown, ArrowRight, Menu, X, Mail, Phone, Linkedin, Target,
   Lightbulb, Users, Handshake, BriefcaseBusiness, GraduationCap,
-  TrendingUp, Rocket, Building2, Send, CheckCircle2
+  TrendingUp, Rocket, Building2
 } from "lucide-react";
 
 const profileImage = "/images/chender-profile.webp";
@@ -70,7 +70,7 @@ function SectionHeading({ eyebrow, title, description }: { eyebrow: string; titl
 
 function App() {
   const [menuOpen, setMenuOpen] = useState(false);
-  const [submitted, setSubmitted] = useState(false);
+  
 
   const links = [
     ["Home", "#home"], ["Journey", "#journey"], ["Expertise", "#expertise"],
@@ -227,21 +227,52 @@ function App() {
               <span className="eyebrow eyebrow-light">LET'S START A CONVERSATION</span>
               <h2>LET'S BUILD<br /><span>SOMETHING MEANINGFUL.</span></h2>
               <p>I believe meaningful opportunities begin with meaningful conversations. I welcome connections around business collaboration, technology initiatives, professional networking and new opportunities.</p>
-              <a href="mailto:Chenderp101@gmail.com" className="contact-detail"><Mail /> Chenderp101@gmail.com</a>
-              <a href="tel:+919392202101" className="contact-detail"><Phone /> +91 9392202101</a>
-              <a href="https://www.linkedin.com/in/chander-p-b7883025b" target="_blank" rel="noreferrer" className="contact-detail"><Linkedin /> Connect on LinkedIn</a>
+              
             </div>
-            <form className="contact-form" onSubmit={handleSubmit}>
-              <h3>Send an Enquiry</h3>
-              <p>Share a little about what you would like to discuss.</p>
-              <label>Full name<input required name="name" placeholder="Your name" /></label>
-              <label>Email address<input required type="email" name="email" placeholder="you@example.com" /></label>
-              <label>Subject<input required name="subject" placeholder="How can we connect?" /></label>
-              <label>Message<textarea required name="message" rows={4} placeholder="Write your message..." /></label>
-              <button className="button button-primary submit-button" type="submit">Submit Enquiry <Send size={16} /></button>
-              {submitted && <p className="form-note"><CheckCircle2 size={16} /> Form preview submitted. Connect a backend or form service to deliver enquiries.</p>}
-              <p className="form-disclaimer">This is a frontend demonstration; messages are not sent or stored yet.</p>
-            </form>
+            <div className="contact-side">
+  <span className="eyebrow">GET IN TOUCH</span>
+
+  <h3>Connect With Me</h3>
+<p>
+  Whether you are exploring a strategic partnership,
+  a business opportunity or a new collaboration,
+  I would be pleased to hear from you.
+</p>
+  <div className="contact-links">
+
+    <a href="mailto:Chenderp101@gmail.com">
+      <Mail />
+      <span>
+        <small>EMAIL ADDRESS</small>
+        Chenderp101@gmail.com
+      </span>
+      <ArrowRight />
+    </a>
+
+    <a href="tel:+919392202101">
+      <Phone />
+      <span>
+        <small>PHONE NUMBER</small>
+        +91 9392202101
+      </span>
+      <ArrowRight />
+    </a>
+
+    <a
+      href="https://www.linkedin.com/in/chander-p-b7883025b"
+      target="_blank"
+      rel="noreferrer"
+    >
+      <Linkedin />
+      <span>
+        <small>LINKEDIN PROFILE</small>
+        Connect professionally
+      </span>
+      <ArrowRight />
+    </a>
+
+  </div>
+</div>
           </div>
         </section>
       </main>
