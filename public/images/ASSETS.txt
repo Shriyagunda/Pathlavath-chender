@@ -1,0 +1,3 @@
+Supplied assets copied into this folder:
+chender-profile.webp
+quantum-logo.webp
