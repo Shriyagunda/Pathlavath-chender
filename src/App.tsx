@@ -77,10 +77,6 @@ function App() {
     ["Leadership", "#leadership"], ["Ventures", "#ventures"], ["Contact", "#contact"]
   ];
 
-  function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    setSubmitted(true);
-  }
 
   return (
     <>
