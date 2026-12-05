@@ -53,6 +53,74 @@ const expertise = [
 
 const associations = ["State Street", "Bank of America", "Bajaj", "Infosys", "BMW"];
 
+
+const certificates = [
+  {
+    title: "Talent Acquisition Training",
+    organization: "Tareeqa Global Solution Pvt. Ltd.",
+    image: "/images/talent-acquisition.jpeg",
+    url: "https://drive.google.com/file/d/12_hK0_9tzFh-bbFZa9XmE93I2SfFTX_w/view",
+    type: "Training Certificate",
+  },
+  {
+    title: "Letter of Recommendation",
+    organization: "Tareeqa Global Solution Pvt. Ltd.",
+    image: "/images/hr-letter-recommendation.jpeg",
+    url: "https://drive.google.com/file/d/1I7ttymV_rCl6okhXFP__5UU8RRCaRo-Z/view",
+    type: "Professional Recognition",
+  },
+  {
+    title: "HR Generalist & Payroll Training",
+    organization: "Tareeqa Global Solution Pvt. Ltd.",
+    image: "/images/hr-generalist-payroll.webp",
+    url: "https://drive.google.com/file/d/1zHQ9EKV9dC2XaTIhbvr-puq0ORcy3FzN/view",
+    type: "Training Certificate",
+  },
+  {
+    title: "HR Analytics Training",
+    organization: "Tareeqa Global Solution Pvt. Ltd.",
+    image: "/images/hr-analytics.jpeg",
+    url: "https://drive.google.com/file/d/15UWZOg-yrIkhXDG3kQrkD-S0oI30d8cj/view",
+    type: "Training Certificate",
+  },
+  {
+    title: "MS Excel Advanced Training",
+    organization: "Tareeqa Global Solution Pvt. Ltd.",
+    image: "/images/ms-excel-advanced.jpeg",
+    url: "https://drive.google.com/file/d/1fP_cUZuWk9gGZDK4FAJn82Gx8hsnxXat/view",
+    type: "Training Certificate",
+  },
+  {
+    title: "Interview Cracking Skills",
+    organization: "Tareeqa Global Solution Pvt. Ltd.",
+    image: "/images/interview-cracking.jpeg",
+    url: "https://drive.google.com/file/d/1fP_cUZuWk9gGZDK4FAJn82Gx8hsnxXat/view",
+    type: "Training Certificate",
+  },
+  {
+    title: "HR Recruiter Training",
+    organization: "Tareeqa Global Solution Pvt. Ltd.",
+    image: "/images/hr-recruiter.jpeg",
+    url: "https://drive.google.com/file/d/1jlV8zj-8pcjq8rD1VSFlSvTA35V43gqR/view",
+    type: "Training Certificate",
+  },
+  {
+    title: "National Service Scheme",
+    organization: "National Service Scheme",
+    image: "",
+    url: "https://drive.google.com/file/d/1R8DpEx3MZxZZycflyhtJTT3GCZQBYziC/view",
+    type: "Certificate of Participation",
+  },
+  {
+    title: "AI Tools",
+    organization: "AI Tools Training",
+    image: "",
+    url: "https://drive.google.com/file/d/1i5ys3AAz8UbPOLNjZGHjYityfRhG321L/view",
+    type: "Professional Development",
+  },
+];
+
+
 const reveal = {
   hidden: { opacity: 0, y: 24 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.65, ease: "easeOut" as const } }
@@ -71,12 +139,15 @@ function SectionHeading({ eyebrow, title, description }: { eyebrow: string; titl
 function App() {
   const [menuOpen, setMenuOpen] = useState(false);
   
-
-  const links = [
-    ["Home", "#home"], ["Journey", "#journey"], ["Expertise", "#expertise"],
-    ["Leadership", "#leadership"], ["Ventures", "#ventures"], ["Contact", "#contact"]
-  ];
-
+const links = [
+  ["Home", "#home"],
+  ["Journey", "#journey"],
+  ["Expertise", "#expertise"],
+  ["Leadership", "#leadership"],
+  ["Ventures", "#ventures"],
+  ["Certifications", "#certifications"],
+  ["Contact", "#contact"]
+];
 
   return (
     <>
@@ -206,6 +277,38 @@ function App() {
             <p className="disclaimer">Professional exposure through my experience at Magic Bus India Foundation. These organizations are not represented as direct employers.</p>
           </div>
         </section>
+
+
+<section className="certifications section-pad" id="certifications">
+  <div className="section-wrap">
+    <SectionHeading
+      eyebrow="PROFESSIONAL DEVELOPMENT"
+      title="CERTIFICATIONS & RECOGNITION"
+      description="My professional training and achievements reflect my commitment to continuous learning and development."
+    />
+
+    <div className="certificate-list">
+      {certificates.map((certificate) => (
+        <div className="certificate-list-item" key={certificate.title}>
+          <div className="certificate-details">
+            <span className="eyebrow">{certificate.type}</span>
+            <h3>{certificate.title}</h3>
+            <p>{certificate.organization}</p>
+          </div>
+
+          <a
+            href={certificate.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="certificate-link"
+          >
+            View Certificate ↗
+          </a>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
 
         <section className="milestones section-wrap section-pad">
           <SectionHeading eyebrow="EXPERIENCE & GROWTH" title="MILESTONES & PROFESSIONAL IMPACT" description="Every stage of my professional journey has contributed to my growth as a leader and entrepreneur." />
