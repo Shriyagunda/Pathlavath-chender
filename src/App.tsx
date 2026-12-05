@@ -26,14 +26,14 @@ const experiences = [
   },
   {
     company: "Raynx System Pvt. Ltd.",
-    role: "Founder & CEO",
+    role: "CEO",
     duration: "1 Year · Previous Venture",
     description:
       "Took an entrepreneurial step by founding Raynx System Pvt. Ltd. and serving as its Founder and CEO. Led the venture with a focus on business development, organizational growth and strategic decision-making."
   },
   {
     company: "Quantum Digital Labs Pvt. Ltd.",
-    role: "Chief Executive Officer",
+    role: "Chief Executive Officer & Founder",
     duration: "Current Organization",
     description:
       "Currently leading Quantum Digital Labs Pvt. Ltd., focusing on business development, technology-driven innovation and organizational growth. Committed to building meaningful partnerships and exploring new opportunities."
@@ -254,7 +254,7 @@ const links = [
               <div className="venture-logo"><img src={quantumLogo} alt="Quantum Digital Labs logo" /></div>
               <span className="eyebrow">CURRENT ORGANIZATION</span>
               <h3>Quantum Digital Labs Pvt. Ltd.</h3>
-              <h4>Chief Executive Officer</h4>
+              <h4>CEO & Founder</h4>
               <p>Currently leading the organization with a focus on business development, technology-driven innovation, organizational growth and meaningful partnerships.</p>
               <div className="venture-tags"><span>Connect</span><span>Innovate</span><span>Transform</span></div>
             </article>
@@ -262,7 +262,7 @@ const links = [
               <div className="venture-symbol"><Building2 size={30} /></div>
               <span className="eyebrow">PREVIOUS VENTURE</span>
               <h3>Raynx System Pvt. Ltd.</h3>
-              <h4>Founder & CEO · 1 Year</h4>
+              <h4>CEO · 1 Year</h4>
               <p>Founded and led Raynx System, gaining entrepreneurial experience in business leadership, organizational responsibilities and strategic decision-making.</p>
             </article>
           </div>
